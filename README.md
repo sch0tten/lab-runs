@@ -8,7 +8,7 @@ machine and which software versions.
 
 | Folder | Article | What it holds |
 |---|---|---|
-| [`pqc-cost-2026-12`](pqc-cost-2026-12/) | What Post-Quantum Cryptography Really Costs | `openssl speed` rates, TLS 1.3 handshake bytes for classical and post-quantum key exchange and certificates, and a count of the connections and handshake bytes behind one page load of four large sites |
+| [`pqc-cost-2026-12`](pqc-cost-2026-12/) | What Post-Quantum Cryptography Really Costs | `openssl speed` rates, TLS 1.3 handshake bytes for classical and post-quantum key exchange and certificates, a count of the connections and handshake bytes behind one page load of four large sites, and the arithmetic that scales it to a month of visits and to an office firewall |
 
 ## Using it
 

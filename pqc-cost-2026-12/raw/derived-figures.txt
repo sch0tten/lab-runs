@@ -1,0 +1,51 @@
+== Handshake bytes to open one front page (all connections)
+https://www.cnn.com/         connections  24  hosts  20  X25519   128,806  today   179,879  ML-DSA-44   613,397  ML-DSA-65   803,968  (x3.41 and x4.47 of today)
+https://www.nytimes.com/     connections   5  hosts   5  X25519    22,070  today    33,440  ML-DSA-44   129,270  ML-DSA-65   169,594  (x3.87 and x5.07 of today)
+https://www.espn.com/        connections 102  hosts  87  X25519   476,045  today   690,488  ML-DSA-44 2,533,305  ML-DSA-65 3,326,024  (x3.67 and x4.82 of today)
+https://www.amazon.com/      connections  57  hosts  43  X25519   280,463  today   386,588  ML-DSA-44 1,457,951  ML-DSA-65 1,918,049  (x3.77 and x4.96 of today)
+https://www.wikipedia.org/   connections   1  hosts   1  X25519     4,913  today     7,173  ML-DSA-44    27,964  ML-DSA-65    36,747  (x3.90 and x5.12 of today)
+
+== amazon.com at 2,300,000,000 visits in 31 days, one cold front page per visit
+pages per second              859
+handshakes per second      48,947
+today           889 TB a month      2.7 Gb/s on average
+ML-DSA-44     3,353 TB a month     10.0 Gb/s on average
+ML-DSA-65     4,412 TB a month     13.2 Gb/s on average
+
+== Census SUSB 2022: people per location
+firms under 500 employees   9.0 per location
+firms of 500 or more        53.0 per location, 65.9 locations per firm (21,041 firms)
+
+== Processor time for one full handshake, hybrid key exchange (measured)
+      p256    486 us   x1.00 of ECDSA P-256   x0.66 of RSA-2048
+   rsa2048    739 us   x1.52 of ECDSA P-256   x1.00 of RSA-2048
+ ML-DSA-44    745 us   x1.53 of ECDSA P-256   x1.01 of RSA-2048
+ ML-DSA-65    945 us   x1.94 of ECDSA P-256   x1.28 of RSA-2048
+
+== FortiGate inspection rate, with one amazon.com front page = 57 connections
+       forwards/s  inspects/s   pages/s   ML-DSA-44   ML-DSA-65
+  50G      85,000         699      12.3         456         359
+  70G     100,000         715      12.5         466         368
+  90G     124,000       1,400      24.6         913         720
+ 120G     140,000       2,100      36.8       1,370       1,080
+ 200G     400,000       7,100     124.6       4,632       3,651
+
+== Next box with ML-DSA-44 certificates: inspection rate x0.652 (measured handshake cost, a floor)
+firm of under 500 employees: 1 location(s) of 9 people, 50G -> 90G
+  hardware, once      $     1,148 -> $     3,820
+  subscription, year  $       531 -> $     2,008
+  cost per year       $       913 -> $     3,282  (x3.59; hardware over 3 years plus the subscription)
+firm of 500 or more employees: 66 location(s) of 53 people, 90G -> 200G
+  hardware, once      $   252,120 -> $   795,366
+  subscription, year  $   132,548 -> $   403,418
+  cost per year       $   216,588 -> $   668,540  (x3.09; hardware over 3 years plus the subscription)
+
+== Next box with ML-DSA-65 certificates: inspection rate x0.514 (measured handshake cost, a floor)
+firm of under 500 employees: 1 location(s) of 9 people, 50G -> 90G
+  hardware, once      $     1,148 -> $     3,820
+  subscription, year  $       531 -> $     2,008
+  cost per year       $       913 -> $     3,282  (x3.59; hardware over 3 years plus the subscription)
+firm of 500 or more employees: 66 location(s) of 53 people, 90G -> 200G
+  hardware, once      $   252,120 -> $   795,366
+  subscription, year  $   132,548 -> $   403,418
+  cost per year       $   216,588 -> $   668,540  (x3.09; hardware over 3 years plus the subscription)

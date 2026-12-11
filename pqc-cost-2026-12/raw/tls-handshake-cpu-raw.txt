@@ -1,0 +1,11 @@
+certs      group            handshakes   per_second    client_us    server_us      both_us
+p256       X25519                27772         2548          273          125          397
+    27772 connections in 6.02s; 4613.29 connections/user sec, bytes read 0 27772 connections in 11 real seconds, 0 bytes read per connection real 10.90 user 6.02 sys 1.55 
+p256       X25519MLKEM768        20751         2065          328          159          486
+    20751 connections in 5.62s; 3692.35 connections/user sec, bytes read 0 20751 connections in 11 real seconds, 0 bytes read per connection real 10.05 user 5.62 sys 1.18 
+rsa2048    X25519MLKEM768        13209         1318          274          465          739
+    13209 connections in 2.73s; 4838.46 connections/user sec, bytes read 0 13209 connections in 11 real seconds, 0 bytes read per connection real 10.02 user 2.73 sys 0.89 
+ML-DSA-44  X25519MLKEM768        17685         1742          378          368          745
+    17685 connections in 5.55s; 3186.49 connections/user sec, bytes read 0 17685 connections in 11 real seconds, 0 bytes read per connection real 10.15 user 5.55 sys 1.13 
+ML-DSA-65  X25519MLKEM768        13597         1346          458          487          945
+    13597 connections in 5.21s; 2609.79 connections/user sec, bytes read 0 13597 connections in 11 real seconds, 0 bytes read per connection real 10.10 user 5.21 sys 1.02 

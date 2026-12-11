@@ -1,0 +1,84 @@
+{
+  "read_on": "2026-12-11",
+  "note": "Figures published by others that the article multiplies with my own measurements. Each has the page it was read on.",
+  "visits": {
+    "source": "https://www.similarweb.com/blog/research/market-research/most-visited-websites-usa/",
+    "what": "Similarweb estimate of visits from the United States, October 2026 (31 days)",
+    "days": 31,
+    "amazon.com": 2300000000
+  },
+  "census_susb_2022": {
+    "source": "https://www.census.gov/data/tables/2022/econ/susb/2022-susb-annual.html",
+    "table": "U.S. and states, NAICS, detailed employment sizes; United States, all industries",
+    "total": {
+      "firms": 6395635,
+      "establishments": 8298562,
+      "employment": 135748407
+    },
+    "under_500": {
+      "firms": 6374594,
+      "establishments": 6912462,
+      "employment": 62250556
+    }
+  },
+  "fortigate": {
+    "source": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/",
+    "what": "Fortinet datasheets: new TCP sessions per second, and SSL inspection connections per second (IPS, average HTTPS)",
+    "models": [
+      {
+        "model": "50G",
+        "datasheet": "fortigate-fortiwifi-50g-series.pdf",
+        "new_sessions_per_s": 85000,
+        "inspected_per_s": 699
+      },
+      {
+        "model": "70G",
+        "datasheet": "fortigate-fortiwifi-70g-series.pdf",
+        "new_sessions_per_s": 100000,
+        "inspected_per_s": 715
+      },
+      {
+        "model": "90G",
+        "datasheet": "fortigate-90g-series.pdf",
+        "new_sessions_per_s": 124000,
+        "inspected_per_s": 1400
+      },
+      {
+        "model": "120G",
+        "datasheet": "fortigate-120g-series.pdf",
+        "new_sessions_per_s": 140000,
+        "inspected_per_s": 2100
+      },
+      {
+        "model": "200G",
+        "datasheet": "fortigate-200g-series.pdf",
+        "new_sessions_per_s": 400000,
+        "inspected_per_s": 7100
+      }
+    ]
+  },
+  "list_prices_usd": {
+    "source": "https://avfirewalls.com/ (pages fortigate-50g.asp, fortigate-90g.asp, fortigate-200g.asp)",
+    "what": "Reseller's published list prices: the appliance alone (SKU FG-<model>), and 1 year of FortiCare Premium with Unified Threat Protection (SKU FC-10-<model>-950-02-12)",
+    "hardware": {
+      "50G": 1148.0,
+      "90G": 3820.0,
+      "200G": 12051.0
+    },
+    "subscription_per_year": {
+      "50G": 530.6,
+      "90G": 2008.3,
+      "200G": 6112.4
+    }
+  },
+  "assumptions": {
+    "note": "Mine, not measured and not published by any vendor.",
+    "cold_front_pages_per_visit": 1,
+    "model_today": {
+      "under_500": "50G",
+      "500_or_more": "90G"
+    },
+    "hardware_depreciation_years": 3,
+    "inspection_rate_scales_with": "processor time of one full handshake (client plus server) in raw/tls-handshake-cpu-raw.txt, today's baseline being ECDSA P-256 certificates with the hybrid key exchange. A floor: a firewall accelerates the classical algorithms in dedicated chips and not ML-DSA."
+  }
+}
