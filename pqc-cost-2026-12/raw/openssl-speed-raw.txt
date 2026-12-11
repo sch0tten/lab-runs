@@ -1,0 +1,39 @@
+Doing rsa2048 verify ops for 2s: 250816 rsa2048 signature verify ops in 1.98s
+options: bn(64,64)
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  2048 bits 0.000291s 0.000008s 0.000008s 0.000299s   3430.7 131304.5 127695.5   3339.4
+                              sign    verify    sign/s verify/s
+ 256 bits EC (prime256v1)   0.0000s   0.0000s 100021.6  33782.9
+ 253 bits EC (Ed25519)   0.0000s   0.0000s  68771.9  28371.0
+                              op      op/s
+ 253 bits ecdh (X25519)   0.0000s  60324.5
+                    rsa2048 0.021237s 0.000009s 0.000296s      47.1  111272.5    3381.4
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa2048 0.022088s 0.000307s 0.000008s      45.3    3259.5  126674.7
+Doing ML-KEM-768 keygen ops for 2s: 96165 ML-KEM-768 KEM keygen ops in 1.98s
+Doing ML-KEM-768 encaps ops for 2s: 143413 ML-KEM-768 KEM encaps ops in 2.00s
+Doing ML-KEM-768 decaps ops for 2s: 91830 ML-KEM-768 KEM decaps ops in 1.98s
+Doing X25519MLKEM768 keygen ops for 2s: 55358 X25519MLKEM768 KEM keygen ops in 2.00s
+Doing X25519MLKEM768 encaps ops for 2s: 43896 X25519MLKEM768 KEM encaps ops in 2.00s
+Doing X25519MLKEM768 decaps ops for 2s: 50436 X25519MLKEM768 KEM decaps ops in 1.98s
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                     X25519 0.000015s 0.000035s 0.000018s   68721.7   28734.7   56063.6
+                 ML-KEM-768 0.000021s 0.000014s 0.000022s   48568.2   71706.5   46378.8
+             X25519MLKEM768 0.000036s 0.000046s 0.000039s   27679.0   21948.0   25472.7
+Doing ML-DSA-44 keygen ops for 2s: 55452 ML-DSA-44 signature keygen ops in 1.98s
+Doing ML-DSA-44 signs ops for 2s: 10933 ML-DSA-44 signature sign ops in 1.99s
+Doing ML-DSA-44 verify ops for 2s: 54559 ML-DSA-44 signature verify ops in 1.99s
+Doing ML-DSA-65 keygen ops for 2s: 29805 ML-DSA-65 signature keygen ops in 1.99s
+Doing ML-DSA-65 signs ops for 2s: 6712 ML-DSA-65 signature sign ops in 1.98s
+Doing ML-DSA-65 verify ops for 2s: 35000 ML-DSA-65 signature verify ops in 1.98s
+Doing SLH-DSA-SHA2-128s keygen ops for 2s: 259 SLH-DSA-SHA2-128s signature keygen ops in 1.98s
+Doing SLH-DSA-SHA2-128s signs ops for 2s: 31 SLH-DSA-SHA2-128s signature sign ops in 2.05s
+Doing SLH-DSA-SHA2-128s verify ops for 2s: 30152 SLH-DSA-SHA2-128s signature verify ops in 1.98s
+Doing SLH-DSA-SHA2-128f keygen ops for 2s: 14929 SLH-DSA-SHA2-128f signature keygen ops in 1.98s
+Doing SLH-DSA-SHA2-128f signs ops for 2s: 650 SLH-DSA-SHA2-128f signature sign ops in 1.99s
+Doing SLH-DSA-SHA2-128f verify ops for 2s: 10625 SLH-DSA-SHA2-128f signature verify ops in 1.98s
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                  ML-DSA-44 0.000036s 0.000182s 0.000036s   28006.1    5494.0   27416.6
+                  ML-DSA-65 0.000067s 0.000295s 0.000057s   14977.4    3389.9   17676.8
+          SLH-DSA-SHA2-128s 0.007645s 0.066129s 0.000066s     130.8      15.1   15228.3
+          SLH-DSA-SHA2-128f 0.000133s 0.003062s 0.000186s    7539.9     326.6    5366.2

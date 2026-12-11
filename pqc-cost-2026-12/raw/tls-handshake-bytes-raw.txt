@@ -1,0 +1,36 @@
+sig                  group             c_write   c_read    total   leaf_der  inter_der
+p256                 X25519                333     1338     1671        485        477  verify_ok=1
+    Peer signature type: ecdsa_secp256r1_sha256
+p256                 X25519MLKEM768       1517     2426     3943        485        477  verify_ok=1
+    Peer signature type: ecdsa_secp256r1_sha256
+    Negotiated TLS1.3 group: X25519MLKEM768
+rsa2048              X25519                333     2314     2647        881        872  verify_ok=1
+    Peer signature type: rsa_pss_rsae_sha256
+rsa2048              X25519MLKEM768       1517     3402     4919        881        872  verify_ok=1
+    Peer signature type: rsa_pss_rsae_sha256
+    Negotiated TLS1.3 group: X25519MLKEM768
+ED25519              X25519                333     1203     1536        421        413  verify_ok=1
+    Peer signature type: ed25519
+ED25519              X25519MLKEM768       1517     2291     3808        421        413  verify_ok=1
+    Peer signature type: ed25519
+    Negotiated TLS1.3 group: X25519MLKEM768
+ML-DSA-44            X25519                333    10879    11212       4081       4073  verify_ok=1
+    Peer signature type: mldsa44
+ML-DSA-44            X25519MLKEM768       1517    11967    13484       4081       4073  verify_ok=1
+    Peer signature type: mldsa44
+    Negotiated TLS1.3 group: X25519MLKEM768
+ML-DSA-65            X25519                333    14826    15159       5610       5602  verify_ok=1
+    Peer signature type: mldsa65
+ML-DSA-65            X25519MLKEM768       1517    15914    17431       5610       5602  verify_ok=1
+    Peer signature type: mldsa65
+    Negotiated TLS1.3 group: X25519MLKEM768
+SLH-DSA-SHA2-128s    X25519                333    24641    24974       8233       8225  verify_ok=1
+    Peer signature type: slhdsa_sha2_128s
+SLH-DSA-SHA2-128s    X25519MLKEM768       1517    25729    27246       8233       8225  verify_ok=1
+    Peer signature type: slhdsa_sha2_128s
+    Negotiated TLS1.3 group: X25519MLKEM768
+SLH-DSA-SHA2-128f    X25519                333    52381    52714      17465      17457  verify_ok=1
+    Peer signature type: slhdsa_sha2_128f
+SLH-DSA-SHA2-128f    X25519MLKEM768       1517    53469    54986      17465      17457  verify_ok=1
+    Peer signature type: slhdsa_sha2_128f
+    Negotiated TLS1.3 group: X25519MLKEM768

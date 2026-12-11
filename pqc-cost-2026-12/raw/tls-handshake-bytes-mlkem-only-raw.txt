@@ -1,0 +1,36 @@
+sig                  group             c_write   c_read    total   leaf_der  inter_der
+p256                 X25519                333     1339     1672        485        478  verify_ok=1
+p256                 X25519MLKEM768       1517     2427     3944        485        478  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+p256                 MLKEM768             1485     2396     3881        485        478  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+rsa2048              X25519                333     2315     2648        881        873  verify_ok=1
+rsa2048              X25519MLKEM768       1517     3403     4920        881        873  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+rsa2048              MLKEM768             1485     3371     4856        881        873  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+ED25519              X25519                333     1203     1536        421        413  verify_ok=1
+ED25519              X25519MLKEM768       1517     2291     3808        421        413  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+ED25519              MLKEM768             1485     2259     3744        421        413  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+ML-DSA-44            X25519                333    10879    11212       4081       4073  verify_ok=1
+ML-DSA-44            X25519MLKEM768       1517    11967    13484       4081       4073  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+ML-DSA-44            MLKEM768             1485    11935    13420       4081       4073  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+ML-DSA-65            X25519                333    14826    15159       5610       5602  verify_ok=1
+ML-DSA-65            X25519MLKEM768       1517    15914    17431       5610       5602  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+ML-DSA-65            MLKEM768             1485    15882    17367       5610       5602  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+SLH-DSA-SHA2-128s    X25519                333    24641    24974       8233       8225  verify_ok=1
+SLH-DSA-SHA2-128s    X25519MLKEM768       1517    25729    27246       8233       8225  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+SLH-DSA-SHA2-128s    MLKEM768             1485    25697    27182       8233       8225  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
+SLH-DSA-SHA2-128f    X25519                333    52380    52713      17465      17456  verify_ok=1
+SLH-DSA-SHA2-128f    X25519MLKEM768       1517    53468    54985      17465      17456  verify_ok=1
+    Negotiated TLS1.3 group: X25519MLKEM768
+SLH-DSA-SHA2-128f    MLKEM768             1485    53436    54921      17465      17456  verify_ok=1
+    Negotiated TLS1.3 group: MLKEM768
