@@ -3,7 +3,7 @@
 Scripts and raw output behind the small measurements I publish on [ure.us](https://ure.us).
 One folder per article. Larger studies have their own repositories.
 
-URE is my personal lab. Everything here ran on hardware I own, and each folder says which
+URE is my lab for the security of AI infrastructure. Everything here ran on hardware I own, and each folder says which
 machine and which software versions.
 
 | Folder | Article | What it holds |
